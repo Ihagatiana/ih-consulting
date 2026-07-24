@@ -1,0 +1,444 @@
+{
+  "brand": "IH Consulting",
+  "common": {
+    "skipToContent": "Aller au contenu",
+    "whatsappCta": "Discuter sur WhatsApp",
+    "offer": {
+      "benefitsLabel": "Ce que vous y gagnez",
+      "differentiatorsLabel": "Pourquoi IH Consulting",
+      "useCasesLabel": "Idéal pour",
+      "readMore": "En savoir plus",
+      "backToProducts": "Retour aux produits",
+      "backToConsulting": "Retour aux services"
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "consulting": "Conseil",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "cta": {
+    "discover": "Découvrir",
+    "contactUs": "Nous contacter",
+    "requestQuote": "Demander un devis",
+    "bookCall": "Réserver un appel",
+    "seeProducts": "Voir les produits",
+    "learnMore": "En savoir plus",
+    "sendMessage": "Envoyer le message"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Conseil & solutions digitales",
+      "title": "Faites grandir votre entreprise avec IH Consulting",
+      "subtitle": "Accompagnement stratégique, développement sur mesure et produits digitaux prêts à l'emploi pour les entrepreneurs et les PME.",
+      "primary": "Réserver un appel",
+      "secondary": "Voir les produits",
+      "imageAlt": "Équipe IH Consulting collaborant sur un projet digital",
+      "badges": {
+        "fast": "Livraison rapide",
+        "support": "Accompagnement humain",
+        "multilingual": "Sites multilingues"
+      }
+    },
+    "stats": {
+      "projects": "Projets livrés",
+      "clients": "Clients satisfaits",
+      "years": "Ans d'expérience",
+      "support": "Support"
+    },
+    "servicesTitle": "Ce que nous faisons",
+    "servicesSubtitle": "Deux façons de travailler ensemble.",
+    "cards": {
+      "consulting": {
+        "title": "Conseil",
+        "text": "Nous analysons vos besoins et bâtissons une feuille de route claire pour votre transformation digitale."
+      },
+      "products": {
+        "title": "Produits",
+        "text": "Des solutions digitales prêtes à l'emploi pour lancer et faire évoluer votre activité rapidement."
+      }
+    },
+    "featuredTitle": "Produits en vedette",
+    "featuredSubtitle": "Une sélection de nos solutions les plus demandées.",
+    "ctaBanner": {
+      "title": "Un projet en tête ?",
+      "text": "Parlons-en. Le premier échange est toujours gratuit.",
+      "button": "Nous contacter"
+    }
+  },
+  "products": {
+    "title": "Nos produits",
+    "subtitle": "Des solutions digitales conçues pour vous faire gagner du temps.",
+    "categories": {
+      "presence": { "label": "Présence web" },
+      "apps": { "label": "Applications & outils métier" },
+      "branding": { "label": "Identité de marque" }
+    },
+    "items": {
+      "starterSite": {
+        "name": "Un site vitrine qui inspire confiance et convertit",
+        "description": "Un site vitrine professionnel, rapide et pensé pour transformer vos visiteurs en clients dès la première visite.",
+        "imageAlt": "Écran d'ordinateur affichant le code d'un site web en cours de développement",
+        "hook": "Sans site web solide, vous perdez des clients avant même le premier contact. Votre vitrine digitale doit convaincre en quelques secondes.",
+        "detail": "Nous concevons un site vitrine sur mesure, rapide et responsive, bâti avec des technologies modernes pour un chargement instantané sur mobile comme sur desktop. Chaque page est pensée pour guider le visiteur vers l'action : présentation claire de votre activité, mise en avant de vos points forts, formulaire de contact optimisé. Le site est également structuré pour le référencement naturel (SEO), afin d'être trouvé par vos futurs clients dès sa mise en ligne.",
+        "benefits": [
+          "Une image professionnelle qui inspire confiance immédiatement",
+          "Un temps de chargement optimisé, même sur mobile",
+          "Une meilleure visibilité sur Google grâce au SEO technique",
+          "Un formulaire de contact qui transforme les visiteurs en prospects",
+          "Une mise à jour simple, sans dépendre d'un développeur",
+          "Un site qui évolue avec votre activité"
+        ],
+        "differentiators": [
+          "Développement entièrement sur mesure, sans template générique",
+          "Technologies modernes garantissant vitesse et fiabilité",
+          "Code propre et documenté, facile à faire évoluer",
+          "Un interlocuteur unique du premier échange à la mise en ligne",
+          "Délais annoncés et respectés"
+        ],
+        "useCases": ["PME", "Indépendants & freelances", "Cabinets de conseil", "Associations", "Commerces de proximité"],
+        "ctaText": "Discutons de votre projet de site vitrine."
+      },
+      "ecommerce": {
+        "name": "Une boutique en ligne prête à générer des ventes",
+        "description": "Une boutique e-commerce clé en main, avec paiement sécurisé et gestion des commandes, pour vendre en ligne dès aujourd'hui.",
+        "imageAlt": "Personne effectuant un achat en ligne sur un ordinateur portable",
+        "hook": "Vendre en ligne ne devrait pas être un casse-tête technique. Vous avez besoin d'une boutique fiable, qui encaisse vos paiements et gère vos commandes sans effort.",
+        "detail": "Nous développons votre boutique en ligne de A à Z : catalogue produits, panier, paiement sécurisé, gestion des stocks et suivi des commandes depuis un tableau de bord simple à utiliser. La solution s'intègre avec vos outils existants (comptabilité, livraison, réseaux sociaux) et s'adapte à votre catalogue, qu'il compte 10 ou 500 produits. Chaque boutique est optimisée pour l'expérience mobile, là où se fait aujourd'hui la majorité des achats en ligne.",
+        "benefits": [
+          "Encaissez vos ventes en ligne en toute sécurité",
+          "Gérez vos stocks et commandes depuis un seul endroit",
+          "Gagnez du temps grâce à l'automatisation des tâches répétitives",
+          "Offrez une expérience d'achat fluide sur mobile",
+          "Intégrez vos outils de livraison et de facturation existants",
+          "Une boutique qui grandit avec votre catalogue"
+        ],
+        "differentiators": [
+          "Une architecture évolutive pensée pour la croissance",
+          "Paiement et données sécurisés selon les bonnes pratiques",
+          "Accompagnement personnalisé du lancement au premier client",
+          "Documentation claire pour gérer votre boutique en autonomie",
+          "Maintenance et évolutions disponibles après la mise en ligne"
+        ],
+        "useCases": ["Commerces & boutiques", "Artisans & créateurs", "PME", "Startups", "Distributeurs"],
+        "ctaText": "Planifiez un premier échange pour lancer votre boutique."
+      },
+      "dashboard": {
+        "name": "Pilotez votre activité en temps réel",
+        "description": "Un tableau de bord sur mesure pour suivre vos ventes, vos stocks et vos clients en un coup d'œil, en temps réel.",
+        "imageAlt": "Tableau de bord analytique avec graphiques de performance à l'écran",
+        "hook": "Prendre les bonnes décisions demande d'avoir les bons chiffres sous les yeux, au bon moment. Sans outil adapté, vous naviguez à l'aveugle.",
+        "detail": "Nous concevons un tableau de bord de gestion connecté à vos données réelles (ventes, stocks, clients, activité) et présenté sous forme de graphiques clairs et actionnables. L'outil est développé sur mesure pour refléter vos indicateurs métier, avec des accès et des permissions adaptés à votre équipe. Il s'intègre avec vos outils existants (boutique en ligne, CRM, fichiers Excel) pour centraliser l'information au même endroit, sans ressaisie manuelle.",
+        "benefits": [
+          "Prenez des décisions plus rapides grâce à des données fiables",
+          "Éliminez les ressaisies manuelles et les erreurs qui vont avec",
+          "Visualisez vos indicateurs clés en un coup d'œil",
+          "Gagnez un temps précieux sur vos reportings mensuels",
+          "Un accès sécurisé, adapté à chaque membre de votre équipe",
+          "Un outil qui évolue avec vos besoins de pilotage"
+        ],
+        "differentiators": [
+          "Un outil conçu autour de vos indicateurs, pas d'un modèle générique",
+          "Intégration avec vos outils métiers existants",
+          "Architecture pensée pour ajouter facilement de nouveaux indicateurs",
+          "Formation incluse pour une prise en main autonome",
+          "Support disponible pour les évolutions futures"
+        ],
+        "useCases": ["PME", "Commerces multi-boutiques", "Cabinets de conseil", "Industrie", "Associations & ONG"],
+        "ctaText": "Contactez-nous pour étudier vos besoins de pilotage."
+      },
+      "portalClient": {
+        "name": "Un espace client qui simplifie vos échanges",
+        "description": "Un portail client sécurisé pour centraliser vos échanges, documents et suivis de dossiers en un seul endroit.",
+        "imageAlt": "Bureau de travail avec ordinateur portable et documents, symbole d'un espace client organisé",
+        "hook": "Envoyer des documents par e-mail et perdre le fil des échanges fait perdre du temps à tout le monde. Vos clients méritent un espace clair pour suivre leurs dossiers.",
+        "detail": "Nous concevons un espace client sécurisé où vos clients peuvent suivre l'avancement de leurs dossiers, consulter et déposer des documents, et échanger avec vous sans passer par une chaîne d'e-mails dispersée. L'accès est protégé par une authentification simple, et l'interface reste claire même pour des utilisateurs peu familiers du digital. Le portail s'adapte à votre activité : suivi de projet, gestion de dossiers, partage de livrables.",
+        "benefits": [
+          "Des échanges centralisés, plus besoin de chercher un e-mail perdu",
+          "Une image professionnelle qui rassure vos clients",
+          "Moins d'appels et d'e-mails pour des demandes de statut",
+          "Un accès sécurisé, disponible à tout moment",
+          "Des documents disponibles au même endroit, pour vous et vos clients",
+          "Un outil qui évolue avec le nombre de vos clients"
+        ],
+        "differentiators": [
+          "Une interface pensée pour des utilisateurs non techniques",
+          "Une sécurité des accès et des données prise au sérieux",
+          "Un espace entièrement adapté à votre activité, pas un outil générique",
+          "Un accompagnement pour la mise en place et la prise en main",
+          "Des évolutions possibles à mesure que vos besoins grandissent"
+        ],
+        "useCases": ["Cabinets de conseil", "Agences", "PME avec suivi de dossiers", "Indépendants", "Associations"],
+        "ctaText": "Contactez-nous pour évaluer votre besoin d'espace client."
+      },
+      "mobileApp": {
+        "name": "Une application mobile qui prolonge votre activité",
+        "description": "Une application mobile sur mesure pour rester connecté à vos clients, où qu'ils soient.",
+        "imageAlt": "Main tenant un smartphone affichant une application mobile",
+        "hook": "Vos clients passent une grande partie de leur temps sur leur téléphone. Une application mobile vous permet de les retrouver là où ils sont déjà.",
+        "detail": "Nous développons votre application mobile sur mesure, pensée pour un usage réel : consultation d'informations, prise de rendez-vous, notifications, ou extension mobile de votre site ou de votre boutique en ligne. L'application est conçue pour fonctionner sur iOS et Android, avec une interface simple et rapide. Chaque fonctionnalité est priorisée selon sa valeur pour vos utilisateurs, afin d'éviter un projet surdimensionné.",
+        "benefits": [
+          "Une présence directe sur le téléphone de vos clients",
+          "Des notifications pour rester en contact au bon moment",
+          "Une expérience plus rapide qu'un site consulté sur mobile",
+          "Une fonctionnalité prioritaire livrée rapidement, sans surcharge inutile",
+          "Une image moderne et innovante pour votre activité",
+          "Une application qui évolue au rythme de vos retours utilisateurs"
+        ],
+        "differentiators": [
+          "Un développement centré sur les fonctionnalités qui comptent vraiment",
+          "Une architecture pensée pour iOS et Android",
+          "Un accompagnement du premier prototype à la mise en ligne sur les stores",
+          "Une communication transparente sur l'avancement du projet",
+          "Une maintenance disponible après le lancement"
+        ],
+        "useCases": ["Commerces & boutiques", "PME avec clientèle mobile", "Startups", "Associations", "Prestataires de services"],
+        "ctaText": "Planifiez un premier échange pour cadrer votre application."
+      },
+      "branding": {
+        "name": "Une identité de marque forte et mémorable",
+        "description": "Logo, charte graphique et supports de communication pour une image de marque cohérente sur tous vos canaux.",
+        "imageAlt": "Planches de couleurs et éléments graphiques d'une identité de marque",
+        "hook": "Une marque qui inspire confiance se reconnaît en un coup d'œil. Sans identité cohérente, chaque support envoie un message différent.",
+        "detail": "Nous créons votre identité de marque complète : logo, palette de couleurs, typographies et déclinaisons pour vos supports (site web, réseaux sociaux, documents commerciaux). Chaque élément est pensé pour refléter vos valeurs et parler à votre clientèle cible. Vous repartez avec une charte graphique claire, réutilisable par vous ou vos prestataires, pour garder une image cohérente sur le long terme.",
+        "benefits": [
+          "Une image professionnelle qui vous démarque de la concurrence",
+          "Une cohérence visuelle sur tous vos supports de communication",
+          "Une charte graphique réutilisable en toute autonomie",
+          "Une meilleure mémorisation de votre marque par vos clients",
+          "Des fichiers sources livrés, sans dépendance technique",
+          "Une base solide pour vos futures campagnes marketing"
+        ],
+        "differentiators": [
+          "Une identité entièrement sur mesure, jamais un template",
+          "Une approche qui allie créativité et stratégie de marque",
+          "Des livrables prêts à l'emploi, pour le web comme le print",
+          "Un accompagnement à chaque étape, jusqu'à validation finale",
+          "Une communication transparente sur les délais et les révisions"
+        ],
+        "useCases": ["Startups", "PME en repositionnement", "Indépendants", "Associations", "Nouveaux commerces"],
+        "ctaText": "Demandez un devis personnalisé pour votre identité de marque."
+      }
+    }
+  },
+  "consulting": {
+    "title": "Ce que nous proposons",
+    "subtitle": "Un accompagnement de bout en bout, adapté à votre réalité.",
+    "categories": {
+      "strategy": { "label": "Stratégie & conseil" },
+      "delivery": { "label": "Développement & intégration" },
+      "training": { "label": "Formation & accompagnement" }
+    },
+    "services": {
+      "strategy": {
+        "title": "Une stratégie digitale qui accélère votre croissance",
+        "text": "Une feuille de route claire et actionnable pour structurer votre présence en ligne et atteindre vos objectifs.",
+        "hook": "Se lancer dans le digital sans plan clair mène souvent à des efforts dispersés et des résultats décevants. Vous avez besoin d'un cap précis.",
+        "detail": "Nous analysons votre activité, votre marché et vos objectifs pour construire une stratégie digitale réaliste et priorisée. Le résultat : une feuille de route concrète, avec des étapes claires, des priorités justifiées et des indicateurs de succès définis dès le départ. Cette stratégie sert de base à toutes vos décisions digitales, qu'il s'agisse de développement web, de communication ou d'outils internes.",
+        "benefits": [
+          "Une vision claire de vos priorités digitales",
+          "Des décisions basées sur des données, pas sur des suppositions",
+          "Un budget digital mieux investi, sans dépenses inutiles",
+          "Des objectifs mesurables pour suivre vos progrès",
+          "Une feuille de route partageable avec toute votre équipe",
+          "Une base solide pour anticiper votre croissance"
+        ],
+        "differentiators": [
+          "Une analyse approfondie de votre contexte, pas de recette toute faite",
+          "Une communication transparente à chaque étape de la réflexion",
+          "Une feuille de route réaliste, adaptée à vos ressources",
+          "Un accompagnement dans la mise en œuvre, pas seulement la théorie",
+          "Une expertise technique qui garantit des recommandations réalisables"
+        ],
+        "useCases": ["Startups en lancement", "PME en transformation digitale", "Cabinets de conseil", "Associations", "Administrations"],
+        "ctaText": "Réservez un premier échange pour clarifier votre stratégie."
+      },
+      "development": {
+        "title": "Des logiciels sur mesure, conçus pour votre métier",
+        "text": "Concevoir et développer des applications web adaptées précisément à vos processus métier, pas l'inverse.",
+        "hook": "Les outils génériques vous obligent à adapter votre façon de travailler à leurs limites. Un logiciel sur mesure s'adapte à vous.",
+        "detail": "Nous concevons et développons des applications web sur mesure : outils internes, plateformes métier, automatisations, intégrations entre vos systèmes existants. Chaque projet démarre par une compréhension fine de vos processus réels, avant d'écrire la moindre ligne de code. Nous utilisons des technologies modernes et éprouvées pour livrer une application performante, sécurisée et facile à faire évoluer dans le temps.",
+        "benefits": [
+          "Un outil qui colle exactement à vos processus, sans compromis",
+          "Une automatisation des tâches répétitives et chronophages",
+          "Une intégration fluide avec vos outils existants",
+          "Une productivité accrue pour vos équipes au quotidien",
+          "Une sécurité renforcée, adaptée à vos données sensibles",
+          "Une solution évolutive qui grandit avec votre activité"
+        ],
+        "differentiators": [
+          "Un développement entièrement sur mesure, sans solution générique forcée",
+          "Une architecture évolutive pensée pour durer",
+          "Un code maintenable, documenté et transmissible",
+          "Des délais annoncés et respectés à chaque étape",
+          "Une maintenance et des évolutions disponibles après la livraison"
+        ],
+        "useCases": ["PME avec processus spécifiques", "Cabinets de conseil", "Industrie", "Associations & ONG", "Administrations"],
+        "ctaText": "Contactez-nous pour étudier la faisabilité de votre projet."
+      },
+      "apiIntegration": {
+        "title": "Des systèmes connectés, sans ressaisie",
+        "text": "Connecter vos outils existants entre eux pour éliminer les ressaisies manuelles et fiabiliser vos données.",
+        "hook": "Quand vos outils ne communiquent pas entre eux, vos équipes perdent du temps à ressaisir les mêmes informations plusieurs fois — avec le risque d'erreurs que cela implique.",
+        "detail": "Nous connectons vos outils existants (comptabilité, CRM, paiement, boutique en ligne, ERP tiers) via leurs API, pour que vos données circulent automatiquement d'un système à l'autre. Chaque intégration est pensée pour fiabiliser vos processus : une commande passée en ligne met à jour votre stock, une nouvelle facture apparaît dans votre comptabilité, un nouveau client est synchronisé partout où il doit l'être. Nous documentons chaque connexion pour que vous en gardiez la maîtrise.",
+        "benefits": [
+          "Fini les ressaisies manuelles entre vos différents outils",
+          "Des données cohérentes, partout où elles sont utilisées",
+          "Moins d'erreurs humaines liées à la saisie répétée",
+          "Des processus plus rapides, du premier contact à la facturation",
+          "Une meilleure visibilité grâce à des données centralisées",
+          "Des outils existants mieux exploités, sans tout remplacer"
+        ],
+        "differentiators": [
+          "Une expertise technique sur l'intégration d'API variées",
+          "Une approche qui part de vos outils existants, sans tout casser",
+          "Une documentation claire de chaque intégration réalisée",
+          "Une communication transparente sur la faisabilité technique",
+          "Un support disponible en cas d'évolution de vos outils"
+        ],
+        "useCases": ["PME avec plusieurs outils métier", "E-commerces", "Cabinets de conseil", "Distributeurs", "Associations"],
+        "ctaText": "Contactez-nous pour étudier vos systèmes à connecter."
+      },
+      "modernization": {
+        "title": "Redonnez vie à vos applications existantes",
+        "text": "Moderniser une application vieillissante pour la rendre plus rapide, plus sûre et plus simple à faire évoluer.",
+        "hook": "Une application qui a bien fonctionné pendant des années peut devenir un frein : lente, difficile à faire évoluer, parfois risquée pour la sécurité de vos données.",
+        "detail": "Nous analysons votre application existante pour identifier ce qui peut être modernisé sans tout reconstruire inutilement : mise à jour des technologies sous-jacentes, amélioration des performances, sécurisation des accès et des données, refonte progressive des parties les plus fragiles. L'objectif est de prolonger la durée de vie de votre outil et de le rendre à nouveau facile à faire évoluer, avec le minimum d'interruption pour vos utilisateurs.",
+        "benefits": [
+          "Une application plus rapide et plus stable au quotidien",
+          "Une sécurité renforcée sur vos données et vos accès",
+          "Une base technique plus simple à faire évoluer à l'avenir",
+          "Une réduction des risques de panne ou d'incident",
+          "Une modernisation progressive, sans interrompre votre activité",
+          "Un outil qui redevient un atout plutôt qu'un frein"
+        ],
+        "differentiators": [
+          "Une analyse rigoureuse avant toute intervention",
+          "Une approche progressive, sans réécriture inutile",
+          "Une priorité donnée à la continuité de votre activité",
+          "Une transparence totale sur les risques et les choix techniques",
+          "Un accompagnement jusqu'à la stabilisation complète"
+        ],
+        "useCases": ["PME avec outils vieillissants", "Associations", "Cabinets de conseil", "Administrations", "Anciens clients d'autres prestataires"],
+        "ctaText": "Demandez un diagnostic de votre application existante."
+      },
+      "training": {
+        "title": "Des équipes autonomes sur leurs outils digitaux",
+        "text": "Former vos équipes aux outils digitaux pour qu'elles gagnent en autonomie et en efficacité au quotidien.",
+        "hook": "Un bon outil sans équipe formée reste sous-exploité. La vraie valeur d'un projet digital se révèle quand vos équipes s'en emparent pleinement.",
+        "detail": "Nous formons vos équipes aux outils digitaux mis en place — site web, tableau de bord, logiciel métier — avec des sessions pratiques, adaptées à leur niveau et à leurs usages réels. L'objectif : que vos collaborateurs sachent utiliser, mettre à jour et dépanner les bases eux-mêmes, sans dépendre systématiquement d'un prestataire externe. Chaque formation est accompagnée d'un support écrit, réutilisable après la session.",
+        "benefits": [
+          "Des équipes autonomes sur leurs outils du quotidien",
+          "Moins de sollicitations pour des tâches simples et répétitives",
+          "Une meilleure adoption des outils mis en place",
+          "Un support de formation réutilisable à tout moment",
+          "Une réduction des coûts de maintenance externe à long terme",
+          "Une équipe plus confiante face aux outils digitaux"
+        ],
+        "differentiators": [
+          "Un contenu de formation adapté à vos outils réels, pas générique",
+          "Une pédagogie pratique, centrée sur vos cas d'usage",
+          "Une disponibilité pour répondre aux questions après la formation",
+          "Une documentation claire remise à chaque participant",
+          "Un accompagnement humain, sans jargon technique inutile"
+        ],
+        "useCases": ["PME", "Associations", "Équipes commerciales", "Administrations", "Nouveaux collaborateurs"],
+        "ctaText": "Planifiez une session de formation pour votre équipe."
+      },
+      "audit": {
+        "title": "Un audit qui révèle vos leviers de croissance",
+        "text": "Analyser l'existant pour identifier concrètement les leviers d'amélioration de vos performances digitales.",
+        "hook": "Avant d'investir davantage dans le digital, il faut savoir précisément ce qui fonctionne et ce qui freine vos résultats.",
+        "detail": "Nous analysons votre site, vos outils et vos processus digitaux existants pour identifier ce qui freine vos performances : vitesse, expérience utilisateur, référencement, sécurité, organisation interne. Vous recevez un rapport clair, sans jargon inutile, avec des recommandations concrètes et priorisées selon leur impact et leur facilité de mise en œuvre. Cet audit peut être suivi d'un accompagnement pour mettre en œuvre les corrections identifiées.",
+        "benefits": [
+          "Une vision objective de vos forces et de vos points faibles",
+          "Des recommandations priorisées selon leur impact réel",
+          "Une meilleure performance de votre site ou de vos outils",
+          "Des investissements digitaux mieux ciblés",
+          "Un rapport clair, compréhensible sans expertise technique",
+          "Une base solide pour vos prochaines décisions digitales"
+        ],
+        "differentiators": [
+          "Une analyse rigoureuse, sans recommandations génériques",
+          "Un rapport clair, orienté action et priorisation",
+          "Une expertise technique qui va au fond des problèmes",
+          "Une transparence totale sur la méthode utilisée",
+          "Un accompagnement possible pour la mise en œuvre"
+        ],
+        "useCases": ["PME", "Sites e-commerce existants", "Associations", "Cabinets de conseil", "Administrations"],
+        "ctaText": "Demandez un audit pour faire le point sur votre situation."
+      }
+    },
+    "processTitle": "Notre méthode",
+    "process": {
+      "step1": {
+        "title": "Écoute",
+        "text": "Nous comprenons vos besoins et vos objectifs."
+      },
+      "step2": {
+        "title": "Proposition",
+        "text": "Nous concevons une solution claire et chiffrée."
+      },
+      "step3": {
+        "title": "Réalisation",
+        "text": "Nous développons et livrons avec rigueur."
+      },
+      "step4": {
+        "title": "Suivi",
+        "text": "Nous vous accompagnons dans la durée."
+      }
+    }
+  },
+  "about": {
+    "title": "À propos de IH Consulting",
+    "lead": "Une entreprise individuelle dédiée à la réussite digitale des entrepreneurs et des PME.",
+    "body": "IH Consulting accompagne les entreprises dans leur transformation digitale. De la stratégie au développement, nous mettons notre expertise au service de projets concrets et durables. Notre approche : l'écoute, la transparence et la qualité.",
+    "imageAlt": "Équipe en réunion de travail autour d'une table",
+    "valuesTitle": "Nos valeurs",
+    "values": {
+      "quality": {
+        "title": "Qualité",
+        "text": "Un travail soigné, testé et pérenne."
+      },
+      "proximity": {
+        "title": "Proximité",
+        "text": "Un interlocuteur unique, à votre écoute."
+      },
+      "transparency": {
+        "title": "Transparence",
+        "text": "Des devis clairs, sans surprise."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Une question, un projet ? Écrivez-nous, nous répondons sous 24 h.",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "subject": "Sujet",
+      "message": "Votre message",
+      "namePlaceholder": "Jean Rakoto",
+      "emailPlaceholder": "vous@exemple.com",
+      "subjectPlaceholder": "Objet de votre demande",
+      "messagePlaceholder": "Décrivez votre besoin…",
+      "success": "Merci ! Votre message a bien été envoyé."
+    },
+    "info": {
+      "title": "Informations",
+      "emailLabel": "E-mail",
+      "phoneLabel": "Téléphone",
+      "whatsappLabel": "WhatsApp",
+      "addressLabel": "Adresse",
+      "address": "Antananarivo, Madagascar"
+    }
+  },
+  "footer": {
+    "tagline": "Conseil et produits digitaux pour votre entreprise.",
+    "navTitle": "Navigation",
+    "contactTitle": "Contact",
+    "rights": "Tous droits réservés."
+  }
+}

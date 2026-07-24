@@ -1,0 +1,444 @@
+{
+  "brand": "IH Consulting",
+  "common": {
+    "skipToContent": "Mankany amin'ny votoaty",
+    "whatsappCta": "Miresaka amin'ny WhatsApp",
+    "offer": {
+      "benefitsLabel": "Ny tombony ho anao",
+      "differentiatorsLabel": "Nahoana ianao no tokony hisafidy ny IH Consulting",
+      "useCasesLabel": "Mety indrindra ho an'ny",
+      "readMore": "Fantaro bebe kokoa",
+      "backToProducts": "Hiverina any amin'ny vokatra",
+      "backToConsulting": "Hiverina any amin'ny tolotra"
+    }
+  },
+  "nav": {
+    "home": "Fandraisana",
+    "products": "Vokatra",
+    "consulting": "Torohevitra",
+    "about": "Momba anay",
+    "contact": "Fifandraisana"
+  },
+  "cta": {
+    "discover": "Hijery",
+    "contactUs": "Mifandraisa aminay",
+    "requestQuote": "Hangataka tombana",
+    "bookCall": "Manaova fotoana",
+    "seeProducts": "Hijery ny vokatra",
+    "learnMore": "Fantaro bebe kokoa",
+    "sendMessage": "Alefaso ny hafatra"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Torohevitra & vahaolana nomerika",
+      "title": "Ampitomboy ny orinasanao miaraka amin'ny IH Consulting",
+      "subtitle": "Torohevitra stratejika, famolavolana manokana ary vokatra nomerika vonona ho an'ny mpandraharaha sy ny orinasa madinika.",
+      "primary": "Manaova fotoana",
+      "secondary": "Hijery ny vokatra",
+      "imageAlt": "Ekipan'ny IH Consulting miara-miasa amin'ny tetikasa nomerika",
+      "badges": {
+        "fast": "Fanaterana haingana",
+        "support": "Fanohanana ara-bakiteny",
+        "multilingual": "Tranonkala maro fiteny"
+      }
+    },
+    "stats": {
+      "projects": "Tetikasa vita",
+      "clients": "Mpanjifa afa-po",
+      "years": "Taona traikefa",
+      "support": "Fanohanana"
+    },
+    "servicesTitle": "Izay ataonay",
+    "servicesSubtitle": "Fomba roa hiarahana miasa.",
+    "cards": {
+      "consulting": {
+        "title": "Torohevitra",
+        "text": "Dinihinay ny filanao ary amboarinay drafitra mazava ho an'ny fanovana nomerika ataonao."
+      },
+      "products": {
+        "title": "Vokatra",
+        "text": "Vahaolana nomerika vonona hampandeha sy hampitombo haingana ny raharahanao."
+      }
+    },
+    "featuredTitle": "Vokatra malaza",
+    "featuredSubtitle": "Safidy amin'ireo vahaolana tadiavina indrindra.",
+    "ctaBanner": {
+      "title": "Manana tetikasa ve ianao ?",
+      "text": "Andao hiresaka. Maimaim-poana foana ny resaka voalohany.",
+      "button": "Mifandraisa aminay"
+    }
+  },
+  "products": {
+    "title": "Ny vokatray",
+    "subtitle": "Vahaolana nomerika natao hitsitsy ny fotoananao.",
+    "categories": {
+      "presence": { "label": "Fisiana an-tserasera" },
+      "apps": { "label": "Rindrambaiko & fitaovana ara-draharaha" },
+      "branding": { "label": "Marika" }
+    },
+    "items": {
+      "starterSite": {
+        "name": "Tranonkala mampatoky sy mahavariana ny mpitsidika",
+        "description": "Tranonkala matihanina sy haingana, natao mba hampiova ny mpitsidika ho mpanjifa hatramin'ny fitsidihana voalohany.",
+        "imageAlt": "Efijery solosaina misy kaody tranonkala eo am-pamolavolana",
+        "hook": "Raha tsy manana tranonkala matanjaka ianao dia very mpanjifa mihitsy alohan'ny fifandraisana voalohany. Ny tranonkalanao dia tokony hampatoky ao anatin'ny segondra vitsivitsy.",
+        "detail": "Mamorona tranonkala manokana ho anao izahay, haingana sy mifanaraka amin'ny fitaovana rehetra (finday, solosaina), miorina amin'ny teknolojia maoderina mba ho haingana foana ny fisokafany. Ny pejy tsirairay dia natao hitarika ny mpitsidika hanao hetsika: filazana mazava ny asanao, fampisehoana ny mahasoa anao, taratasy fifandraisana voatsara. Voalamina ihany koa ny tranonkala ho an'ny SEO, mba ho hita mora amin'ny Google ny mpanjifanao ho avy.",
+        "benefits": [
+          "Endrika matihanina izay mampatoky avy hatrany",
+          "Fotoana fisokafana voatsara, na dia amin'ny finday aza",
+          "Fahitana tsara kokoa amin'ny Google noho ny SEO ara-teknika",
+          "Taratasy fifandraisana izay mamadika mpitsidika ho mpanjifa",
+          "Fanavaozana tsotra, tsy miankina amin'ny developera",
+          "Tranonkala miara-mitombo amin'ny asanao"
+        ],
+        "differentiators": [
+          "Famolavolana manokana tanteraka, tsy misy modely mahazatra",
+          "Teknolojia maoderina miantoka hafainganam-pandeha sy fahatokiana",
+          "Kaody madio sy voarakitra tsara, mora ovaina",
+          "Mpiara-miasa tokana hatramin'ny fifampidinihana voalohany ka hatramin'ny fanokafana",
+          "Fe-potoana ambara sy tanterahina"
+        ],
+        "useCases": ["PME", "Mpisehatra mahaleo tena", "Biraom-panoloran-tsaina", "Fikambanana", "Varotra madinika"],
+        "ctaText": "Andao hiresaka momba ny tetikasa tranonkalanao."
+      },
+      "ecommerce": {
+        "name": "Fivarotana an-tserasera vonona hivarotra",
+        "description": "Fivarotana e-commerce vonona miaraka amin'ny fandoavam-bola azo antoka sy fitantanana ny baiko, hivarotana an-tserasera hatramin'izao.",
+        "imageAlt": "Olona mividy an-tserasera amin'ny solosaina finday",
+        "hook": "Ny fivarotana an-tserasera dia tsy tokony ho olana ara-teknika. Mila fivarotana azo itokisana ianao, izay mandray ny fandoavam-bolanao sy mitantana ny baikonao tsy misy fahasahiranana.",
+        "detail": "Mamorona ny fivarotanao an-tserasera manontolo izahay: lisitry ny vokatra, sobiky, fandoavam-bola azo antoka, fitantanana ny tahiry ary fanaraha-maso ny baiko avy amin'ny tablo tsotra ampiasaina. Mifanaraka amin'ny fitaovanao efa misy (kaonty, fandefasana, tambazotra sosialy) ny vahaolana ary mifanaraka amin'ny lisitrao, na 10 na 500 vokatra aza izany. Voalamina ho an'ny finday ny fivarotana tsirairay, satria any no ankamaroan'ny fividianana an-tserasera ankehitriny.",
+        "benefits": [
+          "Mandray ny varotrao an-tserasera amin'ny fomba azo antoka",
+          "Mitantana ny tahiry sy ny baiko ao amin'ny toerana iray",
+          "Mahazo fotoana noho ny fanovana ho automatika ny asa miverimberina",
+          "Manome traikefa fividianana mora amin'ny finday",
+          "Mampifandray amin'ny fitaovana fandefasana sy fandoavam-bola efa misy",
+          "Fivarotana miara-mitombo amin'ny lisitrao"
+        ],
+        "differentiators": [
+          "Rafitra azo ampitomboina, natao ho an'ny fitomboana",
+          "Fandoavam-bola sy angona voaaro araka ny fomba mahomby",
+          "Fanaraha-maso manokana hatramin'ny fanokafana ka hatramin'ny mpanjifa voalohany",
+          "Torolàlana mazava hitantanana ny fivarotanao mahaleo tena",
+          "Fikojakojana sy fanavaozana azo atao aorian'ny fanokafana"
+        ],
+        "useCases": ["Varotra & fivarotana", "Mpanao asa tanana", "PME", "Startup", "Mpizara"],
+        "ctaText": "Andao hametra fotoana hanombohana ny fivarotanao."
+      },
+      "dashboard": {
+        "name": "Tantano amin'ny fotoana marina ny asanao",
+        "description": "Tablo fitantanana manokana hanaraha-maso ny varotrao, ny tahirinao ary ny mpanjifanao amin'ny fotoana marina.",
+        "imageAlt": "Tablo fandinihana misy tsipika mombamomba ny fahombiazana eo amin'ny efijery",
+        "hook": "Ny fanapahan-kevitra tsara dia mila isa marina eo imasonao, amin'ny fotoana mety. Raha tsy manana fitaovana mifanaraka ianao dia mandeha amin'ny maizina.",
+        "detail": "Mamorona tablo fitantanana mifandray amin'ny angonao marina izahay (varotra, tahiry, mpanjifa, asa), aseho amin'ny sarintanana mazava sy azo ampiasaina. Natao manokana ho an'ny asanao ny fitaovana mba hitaratra ny mari-pamantarana manan-danja ho anao, miaraka amin'ny fidirana sy alalana mifanaraka amin'ny ekipanao. Mifandray amin'ny fitaovanao efa misy (fivarotana an-tserasera, CRM, Excel) mba hanangonana ny fampahalalana ao amin'ny toerana iray, tsy misy fanoratana indroa.",
+        "benefits": [
+          "Manapa-kevitra haingana kokoa noho ny angona azo itokisana",
+          "Manafoana ny fanoratana indroa sy ny hadisoana miaraka aminy",
+          "Mahita ny mari-pamantarana lehibe amin'ny indray mijery",
+          "Mahazo fotoana sarobidy amin'ny tatitra isam-bolana",
+          "Fidirana azo antoka, mifanaraka amin'ny mpikambana tsirairay",
+          "Fitaovana miara-mivoatra amin'ny filanao"
+        ],
+        "differentiators": [
+          "Fitaovana natao manodidina ny mari-pamantaranao, tsy modely mahazatra",
+          "Fifandraisana amin'ny fitaovanao efa misy",
+          "Rafitra vonona hampidirana mari-pamantarana vaovao mora foana",
+          "Fiofanana tafiditra ao anatin'ny tolotra",
+          "Fanohanana ho an'ny fanavaozana ho avy"
+        ],
+        "useCases": ["PME", "Fivarotana maro toerana", "Biraom-panoloran-tsaina", "Indostria", "Fikambanana & ONG"],
+        "ctaText": "Mifandraisa aminay hidinihana ny filanao amin'ny fitantanana."
+      },
+      "portalClient": {
+        "name": "Toerana ho an'ny mpanjifa hanamorana ny fifandraisana",
+        "description": "Portail mpanjifa azo antoka hanangonana ny fifandraisana, ny antontan-taratasy ary ny fanaraha-maso ny raharaha ao amin'ny toerana iray.",
+        "imageAlt": "Toeram-piasana misy solosaina finday sy antontan-taratasy, mariky ny toerana mpanjifa voalamina",
+        "hook": "Ny fandefasana antontan-taratasy amin'ny mailaka sy ny fahaverezan'ny fifandraisana dia mampandany fotoana ho an'ny rehetra. Mendrika toerana mazava hanarahana ny raharahany ny mpanjifanao.",
+        "detail": "Mamorona toerana mpanjifa azo antoka izahay, izay ahafahan'ny mpanjifanao manaraha-maso ny fandrosoan'ny raharahany, mijery sy mametraka antontan-taratasy, ary mifandray aminao tsy misy fifandraisana miparitaka amin'ny mailaka. Voaaro amin'ny fanamarinana tsotra ny fidirana, ary mazava foana ny sehatra na dia ho an'ny mpampiasa tsy mahazatra ny nomerika aza. Mifanaraka amin'ny asanao ny portail: fanaraha-maso tetikasa, fitantanana raharaha, fizarana vokatra.",
+        "benefits": [
+          "Fifandraisana voaangona, tsy mila mikaroka mailaka very intsony",
+          "Endrika matihanina izay mampatoky ny mpanjifanao",
+          "Antso sy mailaka kely kokoa momba ny toe-draharaha",
+          "Fidirana azo antoka, azo idirana na oviana na oviana",
+          "Antontan-taratasy hita ao amin'ny toerana iray, ho anao sy ny mpanjifanao",
+          "Fitaovana miara-mitombo amin'ny isan'ny mpanjifanao"
+        ],
+        "differentiators": [
+          "Sehatra natao ho an'ny mpampiasa tsy manam-pahaizana ara-teknika",
+          "Fiarovana ny fidirana sy ny angona raisina an-tsitrapo",
+          "Toerana mifanaraka tanteraka amin'ny asanao, tsy fitaovana mahazatra",
+          "Fanaraha-maso amin'ny fametrahana sy ny fampiasana voalohany",
+          "Fanavaozana azo atao arakaraka ny fitomboan'ny filanao"
+        ],
+        "useCases": ["Biraom-panoloran-tsaina", "Agences", "PME manaraha-maso raharaha", "Mpisehatra mahaleo tena", "Fikambanana"],
+        "ctaText": "Mifandraisa aminay hamakafakana ny filanao amin'ny toerana mpanjifa."
+      },
+      "mobileApp": {
+        "name": "Rindrambaiko finday izay manitatra ny asanao",
+        "description": "Rindrambaiko finday manokana mba hijanonana mifandray amin'ny mpanjifanao, na aiza na aiza misy azy.",
+        "imageAlt": "Tanana mitazona finday mampiseho rindrambaiko",
+        "hook": "Ny ankamaroan'ny fotoan'ny mpanjifanao dia laniny eo amin'ny findainy. Ny rindrambaiko finday dia ahafahanao mahita azy any amin'izay misy azy.",
+        "detail": "Mamorona ny rindrambaiko findaynao manokana izahay, natao ho an'ny fampiasana marina: fijerena fampahalalana, fanaovana fotoana, fampahalalana, na fanitarana findainy ny tranonkalanao na ny fivarotanao an-tserasera. Natao hiasa amin'ny iOS sy Android ny rindrambaiko, miaraka amin'ny sehatra tsotra sy haingana. Ny endri-javatra tsirairay dia laharam-pahamehana araka ny lanjany ho an'ny mpampiasanao, mba tsy hanaovana tetikasa be loatra.",
+        "benefits": [
+          "Fisiana mivantana eo amin'ny findain'ny mpanjifanao",
+          "Fampahalalana hijanonana mifandray amin'ny fotoana mety",
+          "Traikefa haingana kokoa noho ny tranonkala jerena amin'ny finday",
+          "Endri-javatra laharam-pahamehana atolotra haingana, tsy be loatra",
+          "Endrika maoderina sy mahatsiravina ho an'ny asanao",
+          "Rindrambaiko miara-mivoatra amin'ny hevitry ny mpampiasa"
+        ],
+        "differentiators": [
+          "Famolavolana mifototra amin'ny endri-javatra manan-danja marina",
+          "Rafitra natao ho an'ny iOS sy Android",
+          "Fanaraha-maso hatramin'ny santionany voalohany ka hatramin'ny fanaovana azy any amin'ny store",
+          "Fifandraisana mangarahara momba ny fandrosoan'ny tetikasa",
+          "Fikojakojana azo atao aorian'ny fanokafana"
+        ],
+        "useCases": ["Varotra & fivarotana", "PME manana mpanjifa mampiasa finday", "Startup", "Fikambanana", "Mpanao raharaha tolotra"],
+        "ctaText": "Andao hametra fotoana handrafetana ny rindrambaikonao."
+      },
+      "branding": {
+        "name": "Marika matanjaka sy tsy hadino",
+        "description": "Logo, sary fitarihana ary fitaovana fifandraisana ho an'ny endrika marika mirindra amin'ny lalana rehetra ampiasainao.",
+        "imageAlt": "Loko sy singa an-tsary mombamomba ny marika iray",
+        "hook": "Ny marika mampatoky dia fantatra amin'ny indray mijery. Raha tsy misy firindrana, samy hafa ny hafatra alefan'ny fitaovana tsirairay.",
+        "detail": "Mamorona ny marikao feno izahay: logo, loko, endri-tsoratra ary fampiharana amin'ny fitaovana samihafa (tranonkala, tambazotra sosialy, taratasy varotra). Ny singa tsirairay dia natao hitaratra ny soatoavinao sy hiresaka amin'ny mpanjifa kendrenao. Mahazo torolàlana mazava momba ny marikao ianao, azo ampiasaina irery na amin'ny mpiara-miasa hafa, mba hitazomana firindrana maharitra.",
+        "benefits": [
+          "Endrika matihanina izay mampiavaka anao amin'ny mpifaninana",
+          "Firindrana ara-tsary amin'ny fitaovana fifandraisana rehetra",
+          "Torolàlana azo ampiasaina irery",
+          "Fahatsiarovana tsaratsara kokoa ny marikao avy amin'ny mpanjifa",
+          "Rakitra fototra omena, tsy miankina ara-teknika",
+          "Fototra matanjaka ho an'ny fampielezan-kevitra ho avy"
+        ],
+        "differentiators": [
+          "Marika natao manokana tanteraka, tsy modely mahazatra mihitsy",
+          "Fomba fiasa mampifangaro ny hakingana sy ny paikady ara-marika",
+          "Vokatra vonona hampiasaina, na amin'ny web na amin'ny taratasy printy",
+          "Fanaraha-maso amin'ny dingana rehetra, hatramin'ny fankatoavana farany",
+          "Fifandraisana mangarahara momba ny fe-potoana sy ny fanitsiana"
+        ],
+        "useCases": ["Startup", "PME miova endrika", "Mpisehatra mahaleo tena", "Fikambanana", "Varotra vaovao"],
+        "ctaText": "Angataho tombana manokana ho an'ny marikao."
+      }
+    }
+  },
+  "consulting": {
+    "title": "Izay atolotray",
+    "subtitle": "Fanohanana feno, mifanaraka amin'ny zava-misy anao.",
+    "categories": {
+      "strategy": { "label": "Paikady & torohevitra" },
+      "delivery": { "label": "Famolavolana & fifandraisana" },
+      "training": { "label": "Fiofanana & fanohanana" }
+    },
+    "services": {
+      "strategy": {
+        "title": "Paikady nomerika mampahery ny fitomboanao",
+        "text": "Drafitra mazava sy azo ampiharina hikirakirana ny fisianao an-tserasera sy hahatratrarana ny tanjonao.",
+        "hook": "Ny fidirana amin'ny nomerika tsy misy drafitra mazava dia matetika mitarika ho amin'ny ezaka miparitaka sy vokatra tsy mahafa-po. Mila lalana mazava ianao.",
+        "detail": "Dinihinay ny asanao, ny tsenanao ary ny tanjonao mba hamoronana paikady nomerika azo tanterahina sy voalamina araka ny laharam-pahamehana. Vokatra: drafitra azo tsapain-tanana, misy dingana mazava, laharam-pahamehana voamarina ary mari-pamantarana fahombiazana voafaritra hatrany am-piandohana. Io paikady io no fototry ny fanapahan-kevitra nomerika rehetra ataonao, na famolavolana tranonkala, na fifandraisana, na fitaovana anaty.",
+        "benefits": [
+          "Fahitana mazava ny laharam-pahamehana nomerikanao",
+          "Fanapahan-kevitra miorina amin'ny angona, tsy amin'ny fihevitra fotsiny",
+          "Teti-bola nomerika ampiasaina araka ny tokony ho izy",
+          "Tanjona azo refesina hanarahana ny fandrosoanao",
+          "Drafitra azo zaraina amin'ny ekipanao manontolo",
+          "Fototra matanjaka hikasana ny fitomboanao"
+        ],
+        "differentiators": [
+          "Fandinihana lalina ny toe-javatrao, tsy fomba iray mitovy amin'ny rehetra",
+          "Fifandraisana mangarahara amin'ny dingana rehetra",
+          "Drafitra azo tanterahina, mifanaraka amin'ny loharanonao",
+          "Fanaraha-maso amin'ny fampiharana, tsy teoria fotsiny",
+          "Fahaizana ara-teknika miantoka fanolorana azo tanterahina"
+        ],
+        "useCases": ["Startup manomboka", "PME miova ho nomerika", "Biraom-panoloran-tsaina", "Fikambanana", "Fitondrampanjakana"],
+        "ctaText": "Mametaha fotoana hanazavana ny paikadinao."
+      },
+      "development": {
+        "title": "Rindrambaiko manokana, natao ho an'ny asanao",
+        "text": "Famolavolana sy famoronana rindrambaiko web mifanaraka tsara amin'ny fizotry ny asanao, fa tsy ny mifanohitra amin'izany.",
+        "hook": "Ny fitaovana mahazatra dia manery anao hanova ny fomba fiasanao mba hifanaraka amin'ny fetrany. Ny rindrambaiko manokana kosa mifanaraka aminao.",
+        "detail": "Mamolavola sy mamorona rindrambaiko web manokana izahay: fitaovana anaty, sehatra ara-draharaha, automatisation, fifandraisana amin'ny rafitrao efa misy. Ny tetikasa tsirairay dia manomboka amin'ny fahazoana tsara ny fizotry ny asanao marina, alohan'ny hanoratana kaody na dia iray aza. Mampiasa teknolojia maoderina sy voamarina izahay mba hanolorana rindrambaiko haingana, azo antoka ary mora ovaina.",
+        "benefits": [
+          "Fitaovana mifanaraka tsara amin'ny fizotry ny asanao, tsy misy fifanarahana",
+          "Fanovana ho automatika ny asa miverimberina sy mandany fotoana",
+          "Fifandraisana mora amin'ny fitaovanao efa misy",
+          "Fahaiza-manao mihatsara ho an'ny ekipanao isan'andro",
+          "Fiarovana mihatsara, mifanaraka amin'ny angonao manokana",
+          "Vahaolana azo ampitomboina, miara-mitombo amin'ny asanao"
+        ],
+        "differentiators": [
+          "Famolavolana manokana tanteraka, tsy vahaolana mahazatra terena",
+          "Rafitra azo ampitomboina, natao haharitra",
+          "Kaody voarakitra tsara, mora ovaina sy afindra",
+          "Fe-potoana ambara sy tanterahina amin'ny dingana rehetra",
+          "Fikojakojana sy fanavaozana azo atao aorian'ny fanoloran-draharaha"
+        ],
+        "useCases": ["PME manana fizotra manokana", "Biraom-panoloran-tsaina", "Indostria", "Fikambanana & ONG", "Fitondrampanjakana"],
+        "ctaText": "Mifandraisa aminay hamakafakana ny fahafahana manatanteraka ny tetikasanao."
+      },
+      "apiIntegration": {
+        "title": "Rafitra mifandray, tsy misy fanoratana indroa",
+        "text": "Mampifandray ny fitaovanao efa misy mba hanafoanana ny fanoratana indroa sy hampatoky ny angonao.",
+        "hook": "Rehefa tsy mifampiresaka ny fitaovanao dia mandany fotoana ny ekipanao hanoratra indroa ny fampahalalana mitovy — miaraka amin'ny hadisoana mety hitranga.",
+        "detail": "Mampifandray ny fitaovanao efa misy izahay (kaonty, CRM, fandoavam-bola, fivarotana an-tserasera, ERP hafa) amin'ny alalan'ny API-ny, mba hifindran'ny angonao ho azy avy amin'ny rafitra iray mankany amin'ny hafa. Ny fifandraisana tsirairay dia natao hampatoky ny fizotrao: baiko natao an-tserasera dia manavao ny tahirinao, faktiora vaovao dia miseho ao amin'ny kaontinao, mpanjifa vaovao dia mifanaraka any amin'izay rehetra ilàna azy. Rakitsika mazava ny fifandraisana tsirairay mba hitazomanao ny fifehezana azy.",
+        "benefits": [
+          "Tsy misy fanoratana indroa intsony eo amin'ny fitaovanao samihafa",
+          "Angona mitovy, na aiza na aiza ampiasana azy",
+          "Hadisoan'olombelona kely kokoa noho ny fanoratana miverimberina",
+          "Fizotra haingana kokoa, hatramin'ny fifandraisana voalohany ka hatramin'ny faktiora",
+          "Fahitana tsaratsara kokoa noho ny angona voaangona",
+          "Fitaovana efa misy ampiasaina tsaratsara kokoa, tsy misy fanovana rehetra"
+        ],
+        "differentiators": [
+          "Fahaizana ara-teknika momba ny fampidirana API isan-karazany",
+          "Fomba fiasa manomboka amin'ny fitaovanao efa misy, tsy fanovana rehetra",
+          "Torolàlana mazava ho an'ny fifandraisana tsirairay natao",
+          "Fifandraisana mangarahara momba ny fahafahana ara-teknika",
+          "Fanohanana azo atao rehefa miova ny fitaovanao"
+        ],
+        "useCases": ["PME manana fitaovana maro", "Fivarotana an-tserasera", "Biraom-panoloran-tsaina", "Mpizara", "Fikambanana"],
+        "ctaText": "Mifandraisa aminay hamakafakana ny rafitrao tokony hampifandraisina."
+      },
+      "modernization": {
+        "title": "Avereno velona ny rindrambaikonao efa misy",
+        "text": "Manavao rindrambaiko efa antitra mba hahatonga azy haingana kokoa, azo antoka kokoa ary mora ovaina kokoa.",
+        "hook": "Ny rindrambaiko izay niasa tsara nandritra ny taona maro dia mety ho lasa sakana: miadana, sarotra ovaina, indraindray mampidi-doza ho an'ny fiarovana ny angonao.",
+        "detail": "Dinihinay ny rindrambaikonao efa misy mba hamantarana izay azo havaozina tsy misy fanamboarana indray tsy ilaina: fanavaozana ny teknolojia fototra, fanatsarana ny fahombiazana, fiarovana ny fidirana sy ny angona, fanovana tsikelikely ny ampahany marefo indrindra. Ny tanjona dia ny hanitatra ny fiainan'ny fitaovanao sy hahatonga azy mora ovaina indray, miaraka amin'ny fahatapahana kely indrindra ho an'ny mpampiasanao.",
+        "benefits": [
+          "Rindrambaiko haingana sy matanjaka kokoa isan'andro",
+          "Fiarovana mihatsara ho an'ny angonao sy ny fidiranao",
+          "Fototra ara-teknika mora ovaina kokoa amin'ny ho avy",
+          "Fihenan'ny risika ho an'ny fikorontanana na olana",
+          "Fanavaozana tsikelikely, tsy manakana ny asanao",
+          "Fitaovana lasa tombony indray fa tsy sakana"
+        ],
+        "differentiators": [
+          "Fandinihana marina alohan'ny fisoratana anaty",
+          "Fomba fiasa tsikelikely, tsy fanoratana indray tsy ilaina",
+          "Laharam-pahamehana omena ny fitohizan'ny asanao",
+          "Mangarahara tanteraka momba ny risika sy ny safidy ara-teknika",
+          "Fanaraha-maso hatramin'ny fahatoniana tanteraka"
+        ],
+        "useCases": ["PME manana fitaovana antitra", "Fikambanana", "Biraom-panoloran-tsaina", "Fitondrampanjakana", "Mpanjifa taloha avy amin'ny mpanao raharaha hafa"],
+        "ctaText": "Angataho fanadihadiana ny rindrambaikonao efa misy."
+      },
+      "training": {
+        "title": "Ekipa mahaleo tena amin'ny fitaovana nomerikany",
+        "text": "Fanofanana ny ekipanao amin'ny fitaovana nomerika mba hahazoany fahaleovan-tena sy fahombiazana isan'andro.",
+        "hook": "Ny fitaovana tsara nefa tsy ampiasain'ny ekipa voaofana dia tsy mahasoa be. Ny lanjan'ny tetikasa nomerika dia hita rehefa raisin'ny ekipanao manontolo.",
+        "detail": "Manofana ny ekipanao izahay amin'ny fitaovana nomerika napetraka — tranonkala, tablo fitantanana, rindrambaiko ara-draharaha — amin'ny alalan'ny fotoana ampiharina, mifanaraka amin'ny haavony sy ny fampiasany marina. Tanjona: mba hahaiza mampiasa, manavao ary mamaha olana fototra ny mpiaramiasanao, tsy miankina foana amin'ny mpanao raharaha ivelany. Ny fanofanana tsirairay dia arahin'ny torolàlana an-tsoratra, azo ampiasaina indray aorian'ny fotoana.",
+        "benefits": [
+          "Ekipa mahaleo tena amin'ny fitaovana ampiasainy isan'andro",
+          "Fangatahana kely kokoa ho an'ny asa tsotra sy miverimberina",
+          "Fandraisana tsaratsara kokoa ny fitaovana napetraka",
+          "Torolàlana fanofanana azo ampiasaina indray na oviana na oviana",
+          "Fampihenana ny vidin'ny fikojakojana ivelany amin'ny lava dia lava",
+          "Ekipa matoky kokoa manoloana ny fitaovana nomerika"
+        ],
+        "differentiators": [
+          "Votoatin'ny fanofanana mifanaraka amin'ny fitaovanao marina, tsy mahazatra",
+          "Fomba fampianarana ampiharina, mifototra amin'ny filanao marina",
+          "Fahavononana hamaly ny fanontaniana aorian'ny fanofanana",
+          "Torolàlana mazava omena ny mpandray anjara tsirairay",
+          "Fanaraha-maso araka ny maha-olona, tsy misy teny teknika be loatra"
+        ],
+        "useCases": ["PME", "Fikambanana", "Ekipam-barotra", "Fitondrampanjakana", "Mpiasa vaovao"],
+        "ctaText": "Mandrindra fotoana fanofanana ho an'ny ekipanao."
+      },
+      "audit": {
+        "title": "Fanadihadiana mampiseho ny lalana hitomboanao",
+        "text": "Mandinika ny efa misy mba hamantarana amin'ny fomba tsapain-tanana ny lalana hanatsarana ny fahombiazanao nomerika.",
+        "hook": "Alohan'ny hampiasana vola bebe kokoa amin'ny nomerika dia ilaina ny mahafantatra marina izay mandeha tsara sy izay manakana ny vokatrao.",
+        "detail": "Dinihinay ny tranonkalanao, ny fitaovanao ary ny fizotra nomerika efa misy mba hamantarana izay manakana ny fahombiazanao: hafainganam-pandeha, traikefan'ny mpampiasa, fahitana amin'ny Google, fiarovana, fandaminana anaty. Mahazo tatitra mazava ianao, tsy misy teny teknika be loatra, miaraka amin'ny tolo-kevitra tsapain-tanana sy voalamina araka ny voka-piatraikany sy ny hamorana ny fampiharana azy. Azo arahina fanaraha-maso amin'ny fampiharana ny fanitsiana ity fanadihadiana ity.",
+        "benefits": [
+          "Fahitana marina ny hery sy ny fahalemenao",
+          "Tolo-kevitra voalamina araka ny voka-piatraikany marina",
+          "Fahombiazana mihatsara ho an'ny tranonkalanao na ny fitaovanao",
+          "Fampiasam-bola nomerika kendrena tsara kokoa",
+          "Tatitra mazava, azo takarina na dia tsy manam-pahaizana ara-teknika aza",
+          "Fototra matanjaka ho an'ny fanapahan-kevitra nomerika ho avy"
+        ],
+        "differentiators": [
+          "Fandinihana marina, tsy tolo-kevitra mahazatra",
+          "Tatitra mazava, mikendry hetsika sy laharam-pahamehana",
+          "Fahaizana ara-teknika mandroso lalina ny olana",
+          "Mangarahara tanteraka momba ny fomba fiasa nampiasaina",
+          "Fanaraha-maso azo atao ho an'ny fampiharana"
+        ],
+        "useCases": ["PME", "Fivarotana an-tserasera efa misy", "Fikambanana", "Biraom-panoloran-tsaina", "Fitondrampanjakana"],
+        "ctaText": "Angataho fanadihadiana hijerena ny toe-draharahanao."
+      }
+    },
+    "processTitle": "Ny fomba fiasanay",
+    "process": {
+      "step1": {
+        "title": "Fihainoana",
+        "text": "Fantarinay ny filanao sy ny tanjonao."
+      },
+      "step2": {
+        "title": "Tolo-kevitra",
+        "text": "Amboarinay vahaolana mazava sy voatombana."
+      },
+      "step3": {
+        "title": "Fanatanterahana",
+        "text": "Mamorona sy manolotra amim-pahamarinana izahay."
+      },
+      "step4": {
+        "title": "Fanarahamaso",
+        "text": "Manohana anao maharitra izahay."
+      }
+    }
+  },
+  "about": {
+    "title": "Momba ny IH Consulting",
+    "lead": "Orinasa tokana natokana ho an'ny fahombiazana nomerika ho an'ny mpandraharaha sy orinasa madinika.",
+    "body": "Manohana ny orinasa amin'ny fanovana nomerika ny IH Consulting. Manomboka amin'ny paikady ka hatramin'ny famolavolana, ampiasainay ny fahaizanay ho an'ny tetikasa azo tsapain-tanana sy maharitra. Ny fomba fiasanay: fihainoana, mangarahara ary kalitao.",
+    "imageAlt": "Ekipa mivory miasa manodidina ny latabatra",
+    "valuesTitle": "Ny soatoavinay",
+    "values": {
+      "quality": {
+        "title": "Kalitao",
+        "text": "Asa voavoatra tsara, voatsapa ary maharitra."
+      },
+      "proximity": {
+        "title": "Fifandraisana akaiky",
+        "text": "Mpiara-miresaka tokana, mihaino anao."
+      },
+      "transparency": {
+        "title": "Mangarahara",
+        "text": "Tombana mazava, tsy misy fanaintainana."
+      }
+    }
+  },
+  "contact": {
+    "title": "Mifandraisa aminay",
+    "subtitle": "Manana fanontaniana, tetikasa ? Soraty aminay, mamaly ao anatin'ny 24 ora izahay.",
+    "form": {
+      "name": "Anarana feno",
+      "email": "Adiresy mailaka",
+      "subject": "Lohahevitra",
+      "message": "Ny hafatrao",
+      "namePlaceholder": "Rakoto Jean",
+      "emailPlaceholder": "ianao@ohatra.com",
+      "subjectPlaceholder": "Lohahevitry ny fangatahanao",
+      "messagePlaceholder": "Hazavao ny filanao…",
+      "success": "Misaotra ! Voalefa soa aman-tsara ny hafatrao."
+    },
+    "info": {
+      "title": "Fampahalalana",
+      "emailLabel": "Mailaka",
+      "phoneLabel": "Telefaonina",
+      "whatsappLabel": "WhatsApp",
+      "addressLabel": "Adiresy",
+      "address": "Antananarivo, Madagasikara"
+    }
+  },
+  "footer": {
+    "tagline": "Torohevitra sy vokatra nomerika ho an'ny orinasanao.",
+    "navTitle": "Fitetezana",
+    "contactTitle": "Fifandraisana",
+    "rights": "Zo rehetra voatokana."
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "brand": "IH Consulting",
+  "common": {
+    "skipToContent": "Skip to content",
+    "whatsappCta": "Chat on WhatsApp",
+    "offer": {
+      "benefitsLabel": "What you gain",
+      "differentiatorsLabel": "Why IH Consulting",
+      "useCasesLabel": "Built for",
+      "readMore": "Learn more",
+      "backToProducts": "Back to products",
+      "backToConsulting": "Back to services"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "consulting": "Consulting",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "cta": {
+    "discover": "Discover",
+    "contactUs": "Contact us",
+    "requestQuote": "Request a quote",
+    "bookCall": "Book a call",
+    "seeProducts": "See products",
+    "learnMore": "Learn more",
+    "sendMessage": "Send message"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Consulting & digital solutions",
+      "title": "Grow your business with IH Consulting",
+      "subtitle": "Strategic guidance, custom development and ready-to-use digital products for entrepreneurs and SMEs.",
+      "primary": "Book a call",
+      "secondary": "See products",
+      "imageAlt": "IH Consulting team collaborating on a digital project",
+      "badges": {
+        "fast": "Fast delivery",
+        "support": "Human support",
+        "multilingual": "Multilingual sites"
+      }
+    },
+    "stats": {
+      "projects": "Projects delivered",
+      "clients": "Happy clients",
+      "years": "Years of experience",
+      "support": "Support"
+    },
+    "servicesTitle": "What we do",
+    "servicesSubtitle": "Two ways to work together.",
+    "cards": {
+      "consulting": {
+        "title": "Consulting",
+        "text": "We analyse your needs and build a clear roadmap for your digital transformation."
+      },
+      "products": {
+        "title": "Products",
+        "text": "Ready-to-use digital solutions to launch and scale your business quickly."
+      }
+    },
+    "featuredTitle": "Featured products",
+    "featuredSubtitle": "A selection of our most requested solutions.",
+    "ctaBanner": {
+      "title": "Got a project in mind?",
+      "text": "Let's talk. The first conversation is always free.",
+      "button": "Contact us"
+    }
+  },
+  "products": {
+    "title": "Our products",
+    "subtitle": "Digital solutions designed to save you time.",
+    "categories": {
+      "presence": { "label": "Web presence" },
+      "apps": { "label": "Business apps & tools" },
+      "branding": { "label": "Brand identity" }
+    },
+    "items": {
+      "starterSite": {
+        "name": "A showcase website that builds trust and converts",
+        "description": "A professional, fast website built to turn visitors into customers from the very first visit.",
+        "imageAlt": "Computer screen showing code for a website under development",
+        "hook": "Without a solid website, you lose customers before the first contact ever happens. Your digital storefront has to convince in seconds.",
+        "detail": "We design a custom, fast and fully responsive website, built with modern technologies for instant loading on both mobile and desktop. Every page is designed to guide visitors toward action: a clear presentation of your business, your strengths front and center, an optimised contact form. The site is also structured for search engine visibility (SEO), so future customers can find you as soon as it goes live.",
+        "benefits": [
+          "A professional image that builds trust instantly",
+          "Optimised load times, even on mobile",
+          "Better visibility on Google through technical SEO",
+          "A contact form that turns visitors into leads",
+          "Simple updates, without depending on a developer",
+          "A site that grows alongside your business"
+        ],
+        "differentiators": [
+          "Fully custom development, no generic template",
+          "Modern technologies for speed and reliability",
+          "Clean, documented code that's easy to evolve",
+          "A single point of contact from kickoff to launch",
+          "Deadlines announced and honoured"
+        ],
+        "useCases": ["SMEs", "Freelancers & independents", "Consulting firms", "Associations", "Local businesses"],
+        "ctaText": "Let's talk about your website project."
+      },
+      "ecommerce": {
+        "name": "An online store ready to generate sales",
+        "description": "A turnkey e-commerce store with secure payment and order management, ready to sell online today.",
+        "imageAlt": "Person making an online purchase on a laptop",
+        "hook": "Selling online shouldn't be a technical headache. You need a reliable store that takes payments and handles orders without the hassle.",
+        "detail": "We build your online store end to end: product catalogue, cart, secure payment, stock management and order tracking from a dashboard that's simple to use. The solution connects with your existing tools (accounting, delivery, social media) and adapts to your catalogue, whether it has 10 products or 500. Every store is optimised for mobile shopping, where most online purchases happen today.",
+        "benefits": [
+          "Take online payments securely",
+          "Manage stock and orders from one place",
+          "Save time by automating repetitive tasks",
+          "Deliver a smooth mobile shopping experience",
+          "Connect your existing delivery and invoicing tools",
+          "A store that grows with your catalogue"
+        ],
+        "differentiators": [
+          "A scalable architecture built for growth",
+          "Payment and data secured following best practices",
+          "Personal support from launch to your first customer",
+          "Clear documentation so you can manage the store yourself",
+          "Maintenance and future upgrades available after launch"
+        ],
+        "useCases": ["Shops & retailers", "Makers & creators", "SMEs", "Startups", "Distributors"],
+        "ctaText": "Plan a first call to launch your store."
+      },
+      "dashboard": {
+        "name": "Run your business on real-time data",
+        "description": "A custom dashboard to track your sales, stock and customers at a glance, in real time.",
+        "imageAlt": "Analytics dashboard with performance charts on screen",
+        "hook": "Making the right decisions means having the right numbers in front of you, at the right time. Without the right tool, you're flying blind.",
+        "detail": "We build a management dashboard connected to your real data (sales, stock, customers, activity) and displayed through clear, actionable charts. The tool is custom-built around your actual business metrics, with access and permissions tailored to your team. It connects with your existing tools (online store, CRM, spreadsheets) to centralise information in one place, without manual re-entry.",
+        "benefits": [
+          "Make faster decisions backed by reliable data",
+          "Eliminate manual re-entry and the errors that come with it",
+          "See your key metrics at a glance",
+          "Save valuable time on monthly reporting",
+          "Secure access tailored to each team member",
+          "A tool that evolves with your reporting needs"
+        ],
+        "differentiators": [
+          "A tool built around your metrics, not a generic template",
+          "Integration with your existing business tools",
+          "An architecture designed to add new metrics easily",
+          "Training included for independent use",
+          "Support available for future upgrades"
+        ],
+        "useCases": ["SMEs", "Multi-shop retailers", "Consulting firms", "Industry", "Associations & NGOs"],
+        "ctaText": "Get in touch to discuss your reporting needs."
+      },
+      "portalClient": {
+        "name": "A client space that streamlines your exchanges",
+        "description": "A secure client portal to centralise your exchanges, documents and case tracking in one place.",
+        "imageAlt": "Workspace with laptop and documents, symbolising an organised client space",
+        "hook": "Sending documents by email and losing track of the conversation wastes everyone's time. Your clients deserve a clear space to follow their cases.",
+        "detail": "We design a secure client portal where your clients can track the progress of their cases, view and upload documents, and communicate with you without a scattered email thread. Access is protected by simple authentication, and the interface stays clear even for users who aren't tech-savvy. The portal adapts to your business: project tracking, case management, deliverable sharing.",
+        "benefits": [
+          "Centralised exchanges, no more digging through old emails",
+          "A professional image that reassures your clients",
+          "Fewer calls and emails asking for status updates",
+          "Secure access, available around the clock",
+          "Documents available in one place, for you and your clients",
+          "A tool that scales as your client base grows"
+        ],
+        "differentiators": [
+          "An interface designed for non-technical users",
+          "Access and data security taken seriously",
+          "A space fully tailored to your business, not a generic tool",
+          "Support through setup and onboarding",
+          "Room to grow as your needs evolve"
+        ],
+        "useCases": ["Consulting firms", "Agencies", "SMEs tracking cases", "Independents", "Associations"],
+        "ctaText": "Get in touch to assess your client portal needs."
+      },
+      "mobileApp": {
+        "name": "A mobile app that extends your business",
+        "description": "A custom mobile app to stay connected with your customers, wherever they are.",
+        "imageAlt": "Hand holding a smartphone displaying a mobile app",
+        "hook": "Your customers spend a large part of their time on their phone. A mobile app lets you meet them where they already are.",
+        "detail": "We build your custom mobile app around real use: browsing information, booking appointments, notifications, or a mobile extension of your website or online store. The app is built to run on both iOS and Android, with a simple, fast interface. Every feature is prioritised by the value it brings your users, to keep the project focused rather than oversized.",
+        "benefits": [
+          "A direct presence on your customers' phones",
+          "Notifications to stay in touch at the right moment",
+          "A faster experience than a website browsed on mobile",
+          "Priority features delivered quickly, without unnecessary bloat",
+          "A modern, innovative image for your business",
+          "An app that evolves with your users' feedback"
+        ],
+        "differentiators": [
+          "Development focused on the features that truly matter",
+          "An architecture built for both iOS and Android",
+          "Support from first prototype through to store launch",
+          "Transparent communication on project progress",
+          "Maintenance available after launch"
+        ],
+        "useCases": ["Shops & retailers", "SMEs with mobile-first customers", "Startups", "Associations", "Service providers"],
+        "ctaText": "Plan a first call to scope your app."
+      },
+      "branding": {
+        "name": "A strong, memorable brand identity",
+        "description": "Logo, brand guidelines and communication assets for a consistent image across every channel.",
+        "imageAlt": "Color swatches and graphic elements of a brand identity",
+        "hook": "A brand that inspires trust is recognisable at a glance. Without a consistent identity, every touchpoint sends a different message.",
+        "detail": "We create your complete brand identity: logo, colour palette, typography and variations for every touchpoint (website, social media, sales materials). Every element is designed to reflect your values and speak to your target audience. You walk away with clear brand guidelines, reusable by you or your future providers, to keep a consistent image for years to come.",
+        "benefits": [
+          "A professional image that sets you apart from competitors",
+          "Visual consistency across every communication channel",
+          "Brand guidelines you can reuse independently",
+          "Better brand recall among your customers",
+          "Source files delivered, no technical lock-in",
+          "A solid foundation for future marketing campaigns"
+        ],
+        "differentiators": [
+          "A fully custom identity, never a template",
+          "An approach that blends creativity with brand strategy",
+          "Ready-to-use deliverables, for web and print alike",
+          "Support at every step, through to final approval",
+          "Transparent communication on timelines and revisions"
+        ],
+        "useCases": ["Startups", "SMEs repositioning their brand", "Independents", "Associations", "New businesses"],
+        "ctaText": "Request a personalised quote for your brand identity."
+      }
+    }
+  },
+  "consulting": {
+    "title": "What we offer",
+    "subtitle": "End-to-end guidance, tailored to your reality.",
+    "categories": {
+      "strategy": { "label": "Strategy & consulting" },
+      "delivery": { "label": "Development & integration" },
+      "training": { "label": "Training & support" }
+    },
+    "services": {
+      "strategy": {
+        "title": "A digital strategy that accelerates your growth",
+        "text": "A clear, actionable roadmap to structure your online presence and reach your goals.",
+        "hook": "Going digital without a clear plan usually leads to scattered efforts and disappointing results. You need a precise direction.",
+        "detail": "We analyse your business, your market and your goals to build a realistic, prioritised digital strategy. The result: a concrete roadmap, with clear steps, justified priorities and success metrics defined from the start. This strategy becomes the foundation for every digital decision you make, from web development to communication to internal tools.",
+        "benefits": [
+          "A clear view of your digital priorities",
+          "Decisions based on data, not guesswork",
+          "A digital budget invested where it matters",
+          "Measurable goals to track your progress",
+          "A roadmap you can share with your whole team",
+          "A solid foundation to plan your growth"
+        ],
+        "differentiators": [
+          "An in-depth analysis of your context, not a one-size-fits-all recipe",
+          "Transparent communication at every stage of the thinking",
+          "A realistic roadmap, matched to your actual resources",
+          "Support through implementation, not just theory",
+          "Technical expertise that keeps recommendations achievable"
+        ],
+        "useCases": ["Startups launching", "SMEs going digital", "Consulting firms", "Associations", "Public institutions"],
+        "ctaText": "Book a first call to clarify your strategy."
+      },
+      "development": {
+        "title": "Custom software, built around your business",
+        "text": "Designing and building web applications shaped precisely around your business processes, not the other way around.",
+        "hook": "Off-the-shelf tools force you to bend your way of working to fit their limits. Custom software adapts to you instead.",
+        "detail": "We design and build custom web applications: internal tools, business platforms, automations, integrations between your existing systems. Every project starts with a deep understanding of your real processes, before a single line of code is written. We use modern, proven technologies to deliver an application that's fast, secure and easy to evolve over time.",
+        "benefits": [
+          "A tool that fits your processes exactly, no compromises",
+          "Automation of repetitive, time-consuming tasks",
+          "Smooth integration with your existing tools",
+          "Higher day-to-day productivity for your teams",
+          "Stronger security tailored to your sensitive data",
+          "A scalable solution that grows with your business"
+        ],
+        "differentiators": [
+          "Fully custom development, never a forced generic solution",
+          "A scalable architecture built to last",
+          "Maintainable, documented code you can hand over",
+          "Deadlines announced and honoured at every stage",
+          "Maintenance and future upgrades available after delivery"
+        ],
+        "useCases": ["SMEs with specific processes", "Consulting firms", "Industry", "Associations & NGOs", "Public institutions"],
+        "ctaText": "Contact us to assess the feasibility of your project."
+      },
+      "apiIntegration": {
+        "title": "Connected systems, no more double entry",
+        "text": "Connecting your existing tools together to eliminate manual re-entry and make your data reliable.",
+        "hook": "When your tools don't talk to each other, your team wastes time re-entering the same information more than once — with all the errors that come with it.",
+        "detail": "We connect your existing tools (accounting, CRM, payment, online store, third-party ERP) through their APIs, so your data flows automatically between systems. Every integration is designed to make your processes more reliable: an online order updates your stock, a new invoice appears in your accounting software, a new customer is synced wherever they need to be. We document every connection so you keep full control over it.",
+        "benefits": [
+          "No more manual re-entry between your different tools",
+          "Consistent data, wherever it's used",
+          "Fewer human errors from repeated data entry",
+          "Faster processes, from first contact to invoicing",
+          "Better visibility thanks to centralised data",
+          "More value from your existing tools, without replacing everything"
+        ],
+        "differentiators": [
+          "Technical expertise across a wide range of APIs",
+          "An approach that starts from your existing tools, not a rebuild",
+          "Clear documentation for every integration delivered",
+          "Transparent communication on technical feasibility",
+          "Support available as your tools evolve"
+        ],
+        "useCases": ["SMEs with multiple business tools", "E-commerce businesses", "Consulting firms", "Distributors", "Associations"],
+        "ctaText": "Contact us to review the systems you'd like connected."
+      },
+      "modernization": {
+        "title": "Give your existing applications a new lease of life",
+        "text": "Modernising an ageing application to make it faster, safer and easier to evolve.",
+        "hook": "An application that's served you well for years can turn into a bottleneck: slow, hard to evolve, sometimes risky for the security of your data.",
+        "detail": "We analyse your existing application to identify what can be modernised without an unnecessary full rebuild: updating the underlying technology, improving performance, securing access and data, progressively refactoring the most fragile parts. The goal is to extend the life of your tool and make it easy to evolve again, with minimal disruption for your users.",
+        "benefits": [
+          "A faster, more stable application day to day",
+          "Stronger security for your data and access",
+          "A technical foundation that's easier to evolve going forward",
+          "Fewer risks of downtime or incidents",
+          "Progressive modernisation, without interrupting your business",
+          "A tool that becomes an asset again, not a bottleneck"
+        ],
+        "differentiators": [
+          "A rigorous analysis before any intervention",
+          "A progressive approach, no unnecessary rewrites",
+          "Priority given to business continuity",
+          "Full transparency on risks and technical choices",
+          "Support through to full stabilisation"
+        ],
+        "useCases": ["SMEs with ageing tools", "Associations", "Consulting firms", "Public institutions", "Former clients of other providers"],
+        "ctaText": "Request a diagnostic of your existing application."
+      },
+      "training": {
+        "title": "Teams that are autonomous on their digital tools",
+        "text": "Training your teams on digital tools so they gain autonomy and efficiency day to day.",
+        "hook": "A great tool with an untrained team stays under-used. The real value of a digital project shows once your team fully owns it.",
+        "detail": "We train your teams on the digital tools you've put in place — website, dashboard, business software — through hands-on sessions tailored to their level and real day-to-day use. The goal: your staff can use, update and troubleshoot the basics themselves, without depending on an outside provider for every small task. Every session comes with written material they can reuse afterwards.",
+        "benefits": [
+          "Teams autonomous on their everyday tools",
+          "Fewer requests for simple, repetitive tasks",
+          "Better adoption of the tools you've put in place",
+          "Training material they can reuse anytime",
+          "Lower external maintenance costs over time",
+          "A team that feels more confident with digital tools"
+        ],
+        "differentiators": [
+          "Training content built around your actual tools, not generic material",
+          "A hands-on approach centred on your real use cases",
+          "Availability to answer questions after the session",
+          "Clear documentation handed to every participant",
+          "A human approach, without unnecessary technical jargon"
+        ],
+        "useCases": ["SMEs", "Associations", "Sales teams", "Public institutions", "New employees"],
+        "ctaText": "Plan a training session for your team."
+      },
+      "audit": {
+        "title": "An audit that reveals your growth levers",
+        "text": "Analysing what's already in place to pinpoint concrete levers for improving your digital performance.",
+        "hook": "Before investing further in digital, you need to know exactly what's working and what's holding your results back.",
+        "detail": "We analyse your existing website, tools and digital processes to identify what's limiting your performance: speed, user experience, search visibility, security, internal organisation. You receive a clear report, free of unnecessary jargon, with concrete recommendations prioritised by impact and ease of implementation. This audit can be followed by hands-on support to put the identified fixes into action.",
+        "benefits": [
+          "An objective view of your strengths and weak points",
+          "Recommendations prioritised by real impact",
+          "Better performance from your site or tools",
+          "Digital investments that are better targeted",
+          "A clear report, understandable without technical expertise",
+          "A solid foundation for your next digital decisions"
+        ],
+        "differentiators": [
+          "A rigorous analysis, no generic recommendations",
+          "A clear report, focused on action and priority",
+          "Technical expertise that gets to the root of problems",
+          "Full transparency on the method used",
+          "Optional support to implement the findings"
+        ],
+        "useCases": ["SMEs", "Existing e-commerce sites", "Associations", "Consulting firms", "Public institutions"],
+        "ctaText": "Request an audit to take stock of your situation."
+      }
+    },
+    "processTitle": "Our method",
+    "process": {
+      "step1": {
+        "title": "Listen",
+        "text": "We understand your needs and goals."
+      },
+      "step2": {
+        "title": "Proposal",
+        "text": "We design a clear, costed solution."
+      },
+      "step3": {
+        "title": "Delivery",
+        "text": "We build and deliver with rigor."
+      },
+      "step4": {
+        "title": "Follow-up",
+        "text": "We support you over the long term."
+      }
+    }
+  },
+  "about": {
+    "title": "About IH Consulting",
+    "lead": "A sole proprietorship dedicated to the digital success of entrepreneurs and SMEs.",
+    "body": "IH Consulting supports businesses through their digital transformation. From strategy to development, we put our expertise at the service of concrete, lasting projects. Our approach: listening, transparency and quality.",
+    "imageAlt": "Team in a work meeting around a table",
+    "valuesTitle": "Our values",
+    "values": {
+      "quality": {
+        "title": "Quality",
+        "text": "Careful, tested and durable work."
+      },
+      "proximity": {
+        "title": "Proximity",
+        "text": "A single point of contact, always listening."
+      },
+      "transparency": {
+        "title": "Transparency",
+        "text": "Clear quotes, no surprises."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "A question, a project? Write to us, we reply within 24 h.",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "subject": "Subject",
+      "message": "Your message",
+      "namePlaceholder": "John Doe",
+      "emailPlaceholder": "you@example.com",
+      "subjectPlaceholder": "Subject of your request",
+      "messagePlaceholder": "Describe your need…",
+      "success": "Thank you! Your message has been sent."
+    },
+    "info": {
+      "title": "Information",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "whatsappLabel": "WhatsApp",
+      "addressLabel": "Address",
+      "address": "Antananarivo, Madagascar"
+    }
+  },
+  "footer": {
+    "tagline": "Consulting and digital products for your business.",
+    "navTitle": "Navigation",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved."
+  }
+}
