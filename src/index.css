@@ -1,40 +1,40 @@
 /* ============================================================
-   IH Consulting — Warm Earth Tones theme
-   Blood Red / Blushed Brick as primary accents on a Sand Dune /
-   Dusty Taupe neutral base — used sparingly so the reds stay as
-   highlights, not full-page blocks, keeping it easy on the eyes.
+   IH Consulting — Amber & Deep Teal theme
+   A warm amber-orange as the primary action color, paired with
+   a deep teal accent and a near-black navy for dark sections,
+   on a crisp light-grey neutral base.
    ============================================================ */
 :root {
-  --primary: #8c1c13;
-  --primary-dark: #6e150f;
-  --primary-light: rgba(140, 28, 19, 0.1);
-  --accent: #bf4342;
-  --accent-dark: #9c3433;
+  --primary: #ff9e20;
+  --primary-dark: #e08a12;
+  --primary-light: rgba(255, 158, 32, 0.12);
+  --accent: #1f5c61;
+  --accent-dark: #163f43;
 
-  /* soft card tints, rotated across grids — sand, taupe and blush variants */
-  --tint1: #f0e4d3;
-  --tint1-icon: #8c1c13;
-  --tint2: #ede1d9;
-  --tint2-icon: #bf4342;
-  --tint3: #e7d7c1;
-  --tint3-icon: #7d6a62;
-  --tint4: #f3e2de;
-  --tint4-icon: #6e150f;
+  /* soft card tints, rotated across grids — amber, teal and neutral variants */
+  --tint1: #fff1df;
+  --tint1-icon: #ff9e20;
+  --tint2: #e3efef;
+  --tint2-icon: #1f5c61;
+  --tint3: #eceeef;
+  --tint3-icon: #55636b;
+  --tint4: #fde8d0;
+  --tint4-icon: #e08a12;
 
-  --text: #3e2b25;
-  --text-muted: #7d6a62;
-  --bg: #f8f1e6;
-  --bg-alt: #f1e6d5;
-  --bg-soft: #ecdfcb;
-  --border: rgba(62, 43, 37, 0.12);
-  --panel: #fffbf5;
-  --panel-strong: #fffbf5;
+  --text: #1b222c;
+  --text-muted: #55636b;
+  --bg: #f7f7f8;
+  --bg-alt: #eceded;
+  --bg-soft: #e3e4e6;
+  --border: rgba(27, 34, 44, 0.12);
+  --panel: #ffffff;
+  --panel-strong: #ffffff;
   --radius: 24px;
   --radius-sm: 14px;
-  --shadow-sm: 0 2px 8px rgba(62, 43, 37, 0.07);
-  --shadow: 0 10px 24px rgba(62, 43, 37, 0.11);
-  --shadow-lg: 0 20px 45px rgba(62, 43, 37, 0.15);
-  --glow: 0 12px 28px rgba(140, 28, 19, 0.14);
+  --shadow-sm: 0 2px 8px rgba(27, 34, 44, 0.08);
+  --shadow: 0 10px 24px rgba(27, 34, 44, 0.12);
+  --shadow-lg: 0 20px 45px rgba(27, 34, 44, 0.16);
+  --glow: 0 12px 28px rgba(255, 158, 32, 0.22);
   --max: 1240px;
   --font: 'Inter', 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
   --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -186,7 +186,7 @@ textarea:focus-visible,
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(248, 241, 230, 0.88);
+  background: rgba(247, 247, 248, 0.88);
   backdrop-filter: saturate(160%) blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -773,7 +773,7 @@ textarea:focus-visible,
   flex-wrap: wrap;
 }
 .cta-inner h2 { color: var(--bg); font-size: 1.8rem; margin-bottom: 6px; }
-.cta-inner p { color: rgba(248, 241, 230, 0.85); }
+.cta-inner p { color: rgba(247, 247, 248, 0.85); }
 
 /* ---------- About ---------- */
 .about-wrap { max-width: 1000px; }
@@ -813,8 +813,8 @@ textarea:focus-visible,
 .contact-panel {
   position: sticky;
   top: 100px;
-  background: #2b1f1b;
-  color: #d9c9bd;
+  background: #1b222c;
+  color: #edeeef;
   border-radius: var(--radius);
   padding: 36px 32px;
   box-shadow: var(--shadow);
@@ -843,7 +843,7 @@ textarea:focus-visible,
   font-size: 1rem;
   flex-shrink: 0;
 }
-.contact-info small { display: block; color: #a68f83; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
+.contact-info small { display: block; color: #8a97a0; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
 .contact-info a, .contact-info span { font-weight: 600; color: var(--bg); }
 .whatsapp-pill {
   display: flex;
@@ -887,7 +887,7 @@ textarea:focus-visible,
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .field input::placeholder,
-.field textarea::placeholder { color: #a68f83; }
+.field textarea::placeholder { color: #8a97a0; }
 .field input:focus,
 .field textarea:focus {
   outline: none;
@@ -898,7 +898,7 @@ textarea:focus-visible,
 .form-success {
   color: var(--primary-dark);
   background: var(--primary-light);
-  border: 1px solid rgba(140, 28, 19, 0.25);
+  border: 1px solid rgba(255, 158, 32, 0.25);
   border-radius: var(--radius-sm);
   padding: 12px 14px;
   font-size: 0.9rem;
@@ -907,8 +907,8 @@ textarea:focus-visible,
 
 /* ---------- Footer ---------- */
 .footer {
-  background: #2b1f1b;
-  color: #d9c9bd;
+  background: #1b222c;
+  color: #edeeef;
   margin-top: auto;
 }
 .footer-inner {
@@ -918,16 +918,16 @@ textarea:focus-visible,
   padding: 56px 16px 40px;
 }
 .footer .logo-text { color: var(--bg); }
-.footer-brand p { margin-top: 14px; max-width: 30ch; color: #a68f83; }
+.footer-brand p { margin-top: 14px; max-width: 30ch; color: #8a97a0; }
 .footer-col h4 { color: var(--bg); margin-bottom: 16px; font-size: 1rem; }
 .footer-col ul { list-style: none; display: grid; gap: 10px; }
-.footer-col a, .footer-col li { color: #a68f83; transition: color 0.15s ease; }
+.footer-col a, .footer-col li { color: #8a97a0; transition: color 0.15s ease; }
 .footer-col a:hover { color: var(--accent); }
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding: 20px 0;
   font-size: 0.85rem;
-  color: #8a7368;
+  color: #737f86;
 }
 
 /* ---------- WhatsApp floating button ---------- */
